@@ -1,0 +1,269 @@
+/* =========================
+   DOWNLOAD FORM PAGE
+   ========================= */
+
+.download-hero{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:#fff;
+    padding:170px 0 110px;
+    text-align:center;
+}
+
+.download-hero .container{
+    max-width:1000px;
+    margin:auto;
+    padding:0 20px;
+}
+
+.page-badge{
+    display:inline-block;
+    background:rgba(255,255,255,.18);
+    padding:10px 22px;
+    border-radius:30px;
+    margin-bottom:20px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+.download-hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.download-hero p{
+    max-width:800px;
+    margin:0 auto 30px;
+    line-height:1.8;
+    font-size:18px;
+    opacity:.95;
+}
+
+.download-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:#fff;
+    color:#0f172a;
+    padding:14px 26px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+    text-decoration:none;
+}
+
+.download-btn:hover{
+    transform:translateY(-3px);
+    background:#e2e8f0;
+}
+
+/* =========================
+   FORM INFO SECTION
+   ========================= */
+
+.form-info{
+    padding:90px 0;
+    background:#f8fafc;
+}
+
+.form-info .container{
+    max-width:1100px;
+    margin:auto;
+    padding:0 20px;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-heading span{
+    display:inline-block;
+    color:#2563eb;
+    font-size:14px;
+    letter-spacing:1px;
+    margin-bottom:10px;
+    font-weight:600;
+}
+
+.section-heading h2{
+    font-size:38px;
+    color:#0f172a;
+    font-weight:700;
+}
+
+/* GRID */
+
+.content-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+
+.content-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+    transition:.3s;
+    text-align:center;
+}
+
+.content-card:hover{
+    transform:translateY(-8px);
+}
+
+.content-card svg{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.content-card h4{
+    color:#0f172a;
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.content-card ul{
+    list-style:none;
+    padding:0;
+}
+
+.content-card li{
+    color:#64748b;
+    margin-bottom:10px;
+    line-height:1.6;
+}
+
+/* =========================
+   CHECKLIST SECTION
+   ========================= */
+
+.checklist-section{
+    padding:90px 0;
+    background:#fff;
+}
+
+.checklist-section .container{
+    max-width:1000px;
+    margin:auto;
+    padding:0 20px;
+}
+
+.checklist{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.checklist div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:#f8fafc;
+    padding:15px 18px;
+    border-radius:10px;
+    color:#0f172a;
+    font-weight:500;
+    transition:.3s;
+}
+
+.checklist div svg{
+    color:#22c55e;
+}
+
+.checklist div:hover{
+    transform:translateX(5px);
+}
+
+/* =========================
+   GUIDELINES
+   ========================= */
+
+.guidelines-section{
+    padding:90px 0;
+    background:#f8fafc;
+}
+
+.guidelines-box{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:50px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+    border-left:6px solid #2563eb;
+}
+
+.guidelines-box h2{
+    color:#0f172a;
+    margin-bottom:25px;
+}
+
+.guidelines-box ol{
+    padding-left:20px;
+}
+
+.guidelines-box li{
+    margin-bottom:15px;
+    color:#475569;
+    line-height:1.8;
+}
+
+/* =========================
+   BOTTOM CTA
+   ========================= */
+
+.download-bottom{
+    padding:100px 0;
+    text-align:center;
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:#fff;
+}
+
+.download-bottom .container{
+    max-width:900px;
+    margin:auto;
+    padding:0 20px;
+}
+
+.download-bottom h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.download-bottom p{
+    font-size:18px;
+    margin-bottom:30px;
+    line-height:1.7;
+    opacity:.95;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media(max-width:768px){
+
+    .download-hero{
+        padding:150px 0 90px;
+    }
+
+    .download-hero h1{
+        font-size:36px;
+    }
+
+    .section-heading h2{
+        font-size:30px;
+    }
+
+    .guidelines-box{
+        padding:30px;
+    }
+
+    .download-bottom h2{
+        font-size:30px;
+    }
+}

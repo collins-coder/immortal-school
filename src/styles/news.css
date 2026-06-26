@@ -1,0 +1,149 @@
+/* ===========================
+   HERO (MATCH REQUIREMENTS STYLE)
+=========================== */
+
+.news-hero {
+    padding: 140px 0 90px;
+    background: linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+    color: #fff;
+    text-align: center;
+}
+
+.page-badge {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.15);
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.news-hero h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.news-hero p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    color: #dbeafe;
+    font-size: 18px;
+}
+
+/* ===========================
+   SECTION BASE
+=========================== */
+
+.news-section {
+    padding: 90px 0;
+    background: #f8fafc;
+}
+
+/* reuse same header style as requirements */
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 40px;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.section-header p {
+    margin-top: 15px;
+    color: #64748b;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 25px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.news-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+    transition: .3s;
+    border-left: 5px solid #2563eb;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,.10);
+}
+
+/* TAG (like badge inside card) */
+
+.news-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+
+.news-card h4 {
+    color: #0f172a;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.news-card p {
+    color: #64748b;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width: 992px) {
+    .news-hero h1 {
+        font-size: 42px;
+    }
+
+    .section-header h2 {
+        font-size: 32px;
+    }
+}
+
+@media(max-width: 768px) {
+    .news-hero h1 {
+        font-size: 34px;
+    }
+
+    .news-hero p {
+        font-size: 16px;
+    }
+
+    .news-card {
+        padding: 25px;
+    }
+}

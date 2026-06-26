@@ -1,0 +1,210 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero-section{
+    position:relative;
+    padding:140px 0 100px;
+    background:
+        linear-gradient(rgba(5,23,42,.82),rgba(5,23,42,.82)),
+        url("../assets/school-hero.jpg") center/cover no-repeat;
+    overflow:hidden;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(
+        90deg,
+        rgba(5,23,42,.82) 0%,
+        rgba(5,23,42,.65) 45%,
+        rgba(5,23,42,.25) 100%
+    );
+}
+
+.hero-section .container{
+    position:relative;
+    z-index:2;
+}
+
+/* ===========================
+   LEFT CONTENT
+=========================== */
+
+.hero-content{
+    max-width:620px;
+}
+
+.hero-badge{
+    display:inline-block;
+    padding:10px 18px;
+    background:#dbeafe;
+    color:#2563eb;
+    border-radius:30px;
+    font-weight:600;
+    font-size:14px;
+    margin-bottom:22px;
+}
+
+.hero-title{
+    font-size:58px;
+    font-weight:800;
+    line-height:1.1;
+    color:#fff;
+    margin-bottom:25px;
+}
+
+.hero-title span{
+    color:#38bdf8;
+}
+
+.hero-text{
+    color:#dbeafe;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.hero-features{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.hero-feature{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:white;
+    font-size:16px;
+}
+
+.hero-feature svg{
+    color:#38bdf8;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.hero-buttons{
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.hero-btn-primary{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 28px;
+    background:#2563eb;
+    color:white;
+    border-radius:10px;
+    font-weight:600;
+    transition:.35s;
+}
+
+.hero-btn-primary:hover{
+    background:#1d4ed8;
+    color:white;
+    transform:translateY(-3px);
+}
+
+.hero-btn-secondary{
+    padding:15px 28px;
+    border:2px solid white;
+    border-radius:10px;
+    color:white;
+    font-weight:600;
+    transition:.35s;
+}
+
+.hero-btn-secondary:hover{
+    background:white;
+    color:#0f172a;
+}
+
+/* ===========================
+   IMAGE
+=========================== */
+
+.hero-image-wrapper{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-image{
+    width:100%;
+    max-width:520px;
+    height:600px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:
+        0 30px 60px rgba(0,0,0,.35);
+    border:6px solid rgba(255,255,255,.15);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .hero-section{
+        padding:120px 0 70px;
+        text-align:center;
+    }
+
+    .hero-content{
+        max-width:100%;
+    }
+
+    .hero-title{
+        font-size:46px;
+    }
+
+    .hero-features{
+        align-items:center;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+        margin-bottom:45px;
+    }
+
+    .hero-image{
+        max-width:100%;
+        height:420px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:36px;
+    }
+
+    .hero-text{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .hero-btn-primary,
+    .hero-btn-secondary{
+        width:100%;
+        justify-content:center;
+    }
+
+}

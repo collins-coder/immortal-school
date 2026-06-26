@@ -1,0 +1,153 @@
+/* ==========================
+   FOOTER
+========================== */
+
+.footer-section{
+    position:relative;
+    margin-top:120px;
+    background:#071224;
+    color:#fff;
+    border-top:5px solid #2563eb;
+}
+
+.footer-section::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:1px;
+    background:rgba(255,255,255,.08);
+}
+
+.footer-section .container{
+    padding:70px 0 25px;
+}
+
+/* LOGO */
+
+.footer-logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.footer-logo .logo-circle{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+    font-weight:700;
+    font-size:20px;
+}
+
+.footer-logo h4{
+    margin:0;
+    font-size:22px;
+    color:#fff;
+}
+
+.footer-logo span{
+    color:#94a3b8;
+    font-size:13px;
+}
+
+/* TEXT */
+
+.footer-text{
+    color:#cbd5e1;
+    line-height:1.9;
+    font-size:15px;
+}
+
+/* TITLES */
+
+.footer-heading{
+    color:#fff;
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+/* LINKS */
+
+.footer-links{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.footer-links li{
+    margin-bottom:14px;
+}
+
+.footer-links a{
+    color:#cbd5e1;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:#38bdf8;
+    padding-left:6px;
+}
+
+/* CONTACT */
+
+.footer-text svg{
+    color:#38bdf8;
+    flex-shrink:0;
+}
+
+/* LINE */
+
+.footer-line{
+    margin:45px 0 20px;
+    border:none;
+    border-top:1px solid rgba(255,255,255,.08);
+}
+
+/* BOTTOM */
+
+.footer-bottom{
+    text-align:center;
+}
+
+.footer-bottom p{
+    margin:0;
+    color:#94a3b8;
+    font-size:14px;
+    letter-spacing:.4px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:991px){
+
+    .footer-section{
+        margin-top:80px;
+    }
+
+    .footer-logo{
+        justify-content:flex-start;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer-section .container{
+        padding:60px 0 20px;
+    }
+
+    .footer-heading{
+        margin-top:20px;
+    }
+
+}

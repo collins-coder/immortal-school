@@ -1,0 +1,233 @@
+/* ==========================
+   HEADER
+========================== */
+
+.vm-header{
+    padding:140px 0 90px;
+    text-align:center;
+    color:#fff;
+    background:linear-gradient(135deg,#1e3a8a,#2563eb,#3b82f6);
+}
+
+.vm-tag{
+    display:inline-block;
+    padding:10px 22px;
+    border-radius:30px;
+    background:rgba(255,255,255,.15);
+    margin-bottom:20px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+.vm-header h1{
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.vm-header p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.9;
+    color:#dbeafe;
+    font-size:18px;
+}
+
+/* ==========================
+   VISION & MISSION
+========================== */
+
+.vm-section{
+    padding:90px 0;
+    background:#f8fafc;
+}
+
+.vm-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:35px;
+}
+
+.vm-card{
+    background:#fff;
+    padding:45px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.vm-card:hover{
+    transform:translateY(-8px);
+}
+
+.vm-icon{
+    width:85px;
+    height:85px;
+    margin:auto auto 25px;
+    border-radius:50%;
+    background:#eff6ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.vm-icon svg{
+    color:#2563eb;
+}
+
+.vm-card h2{
+    color:#0f172a;
+    margin-bottom:18px;
+}
+
+.vm-card p{
+    color:#64748b;
+    line-height:1.9;
+}
+
+/* ==========================
+   VALUES
+========================== */
+
+.values-wrapper{
+    padding:90px 0;
+    background:#fff;
+}
+
+.vm-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.vm-heading span{
+    color:#2563eb;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.vm-heading h2{
+    margin-top:15px;
+    color:#0f172a;
+    font-size:40px;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.value-box{
+    background:#f8fafc;
+    border-radius:18px;
+    padding:35px;
+    text-align:center;
+    transition:.3s;
+}
+
+.value-box:hover{
+    transform:translateY(-8px);
+    background:#2563eb;
+}
+
+.value-box:hover h4,
+.value-box:hover p,
+.value-box:hover svg{
+    color:#fff;
+}
+
+.value-box svg{
+    color:#2563eb;
+    margin-bottom:18px;
+    transition:.3s;
+}
+
+.value-box h4{
+    margin-bottom:15px;
+    color:#0f172a;
+    transition:.3s;
+}
+
+.value-box p{
+    color:#64748b;
+    line-height:1.8;
+    transition:.3s;
+}
+
+/* ==========================
+   MOTTO
+========================== */
+
+.motto-section{
+    padding:90px 0;
+    background:#0f172a;
+}
+
+.motto-card{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#fff;
+    padding:60px;
+    border-radius:20px;
+    background:linear-gradient(135deg,#1e3a8a,#2563eb);
+}
+
+.motto-card span{
+    display:inline-block;
+    margin-bottom:20px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+.motto-card h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.motto-card p{
+    color:#dbeafe;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media(max-width:992px){
+
+    .vm-header{
+        padding:120px 0 80px;
+    }
+
+    .vm-header h1{
+        font-size:42px;
+    }
+
+    .vm-heading h2{
+        font-size:34px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .vm-header h1{
+        font-size:34px;
+    }
+
+    .vm-card{
+        padding:30px;
+    }
+
+    .motto-card{
+        padding:35px 25px;
+    }
+
+    .motto-card h2{
+        font-size:30px;
+    }
+
+}

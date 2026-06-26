@@ -1,0 +1,165 @@
+.fees-hero{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:#fff;
+    padding:170px 0 110px;
+    text-align:center;
+}
+
+.page-badge{
+    display:inline-block;
+    padding:10px 22px;
+    background:rgba(255,255,255,.18);
+    border-radius:30px;
+    margin-bottom:20px;
+    letter-spacing:1px;
+    font-size:14px;
+}
+
+.fees-hero h1{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.fees-hero p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.fees-section,
+.payment-section,
+.fees-note{
+    padding:90px 0;
+}
+
+.payment-section{
+    background:#f8fafc;
+}
+
+.section-header{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-header h2{
+    font-size:38px;
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.section-header p{
+    color:#64748b;
+}
+
+.fees-table{
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+}
+
+.table-header,
+.table-row{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr 1fr;
+}
+
+.table-header{
+    background:#2563eb;
+    color:#fff;
+    font-weight:700;
+}
+
+.table-header div,
+.table-row div{
+    padding:18px;
+}
+
+.table-row:nth-child(even){
+    background:#f8fafc;
+}
+
+.table-row:nth-child(odd){
+    background:#fff;
+}
+
+.payment-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.payment-card{
+    background:#fff;
+    padding:35px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(15,23,42,.08);
+    transition:.3s;
+}
+
+.payment-card:hover{
+    transform:translateY(-8px);
+}
+
+.payment-card svg{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.payment-card h4{
+    color:#0f172a;
+    margin-bottom:15px;
+}
+
+.payment-card p{
+    color:#64748b;
+    line-height:1.8;
+}
+
+.note-box{
+    background:#2563eb;
+    color:#fff;
+    padding:45px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.note-box h3{
+    margin-bottom:15px;
+}
+
+.note-box p{
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+    .fees-hero{
+        padding:150px 0 90px;
+    }
+
+    .fees-hero h1{
+        font-size:36px;
+    }
+
+    .section-header h2{
+        font-size:30px;
+    }
+
+    .table-header,
+    .table-row{
+        grid-template-columns:1fr;
+    }
+
+    .table-header{
+        display:none;
+    }
+
+    .table-row div{
+        border-bottom:1px solid #e2e8f0;
+    }
+
+}
