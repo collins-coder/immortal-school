@@ -74,14 +74,17 @@ function Navbar() {
           onClick={closeMenus}
         >
 
-          <div className="logo-circle">
-            IS
-          </div>
-
-          <div className="logo-text">
-            <h4>IMMORTAL</h4>
-            <span>SCHOOL</span>
-          </div>
+          <div className="logo-image">
+            <img
+            src="/logo192.png"
+            alt=""
+            className="school-logo"
+            />
+            </div>
+            <div className="logo-text">
+              <h4>IMMORTAL</h4>
+              <span>SCHOOL</span>
+              </div>
 
         </NavLink>
 
